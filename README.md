@@ -1,11 +1,11 @@
-# Max7219
+# Max7219Driver
 
 A small MAX7219 driver for Arduino-compatible boards.
 
 It is a **low-level driver**, not a graphics library: it exposes the chip's registers and raw 8-row bitmap writes, so you can build your own framebuffer, fonts, or animation layer on top.
 
 - **Author:** Saswata Mondal
-- **Version:** 1.0.0
+- **Version:** 1.1.0
 - **License:** MIT 
 
 ---
@@ -330,6 +330,7 @@ void setup()
 
 - [`examples/Draw_Bitmap`](examples/Draw_Bitmap/) — draw a heart on a single 8x8 module
 - [`examples/Four_Module_Chain`](examples/Four_Module_Chain/) — different images and brightness on four chained modules
+- [`examples/Control_Registers`](examples/Control_Registers/) — intensity, scan limit, display test, decode mode, shutdown, and clock speed
 
 Each example is a complete Arduino sketch.
 

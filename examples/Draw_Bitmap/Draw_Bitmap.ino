@@ -23,7 +23,7 @@
 const uint8_t CS = 4;
 
 // 1 MHz SPI, CS pin 4, one MAX7219 module
-Max7219 max7(1000000, CS, 1);
+Max7219 max7219IC(1000000, CS, 1);
 
 // 8 rows of 8 pixels
 uint8_t heart[8] = {
@@ -44,9 +44,8 @@ void setup()
 
   SPI.begin();              // XIAO ESP32S3: SPI.begin(7, 8, 9, 4);
 
-  max7.init(false, false, DecodeMode::None, 7, 8);
-  max7.clear_all_digits(0, 0);
-  max7.write_all_digits(0, 0, heart);
+  max7219IC.init(false, false, DecodeMode::None, 7, 8);
+  max7219IC.write_all_digits(0, 0, heart);
 }
 
 void loop()
